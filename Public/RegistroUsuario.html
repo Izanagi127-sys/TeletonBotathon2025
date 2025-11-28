@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Registro</title>
+    <script src="../bundles/jquery%3Fv=9wcCG1EvGgZxYnnnvE-qr1g33eP6Cb-Iw1wi7CB3pyI1"></script>
+
+    <script src="../bundles/bootstrap%3Fv=1L3V-L3ix1hxhvQ59-8oaZ8sOSyPhG3LGWKRhi28rN01"></script>
+
+    <script src="../bundles/kendo%3Fv=Qvk8E-CyBiEzP31qtG6ibF3_hNM4J4Os9CrqxPkf8t01"></script>
+
+    <script src="../bundles/teleton%3Fv=pHz_OK4WPRyAN10yDmwMqTnJcgEx3FyjMZOsehF1Up01"></script>
+
+    <script src="../bundles/jquery-validate%3Fv=Hu6ykqZcNW1quRvcMKCxm9jhNEY9ythcqWfsSaUs5rI1"></script>
+
+    <script src="../bundles/bootstrap-plugins%3Fv=BlVf4ddv_N8qQx7Uk-KVaAr6MDwtx2rvUEwdsEi5U7U1"></script>
+
+    <script src="../bundles/jquery-plugins%3Fv=uiu8X8OVYcJ8GD2cF3zLtTAHAhMspvSh0u3bGsSPCm01"></script>
+
+    <script src="../bundles/signalR%3Fv=FF0xskWhvTy0u8QfF8rQq6EaBmDnj3gk9g_pdu7W-us1"></script>
+
+    <script src="../bundles/registrar%3Fv=EoDjvnrh__bAp3ZYI2iJ9eeHfpeOajlto_Re65aNEI01"></script>
+
+    <!--    Styles     -->
+    <link href="../Content/kendocss%3Fv=vpNu9hDaa6gatnTVGm0Aeua9VhW1YIJtBGOXlubSigM1.css" rel="stylesheet"/>
+
+    <link href="../Content/boostrap%3Fv=_xxQwIYgbLidK1zKdXFllPXLrKbWxrPZBHV49iZ5ifs1.css" rel="stylesheet"/>
+
+    <link href="../Content/teleton%3Fv=jiOVbaH4Heenk6a-wtrV-Mtayaf8xJZXMYJInxmLpuw1.css" rel="stylesheet"/>
+
+    <script src="../signalr/hubs"></script>
+    <link rel=icon href="../Content/favicon.ico" sizes="16x16" type="image/png">
+    
+</head>
+<body>
+    <div class="container">
+        <div style="height: 80px;" class="navbar navbar-default navbar-main" role="navigation">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                    <span class="sr-only"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="logo" href="Login.html">
+                    <div class="logo1">
+                        &nbsp;
+                        <img src="../Content/images/Logo2020a.png" width=60 />
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <script src="../bundles/registrar%3Fv=EoDjvnrh__bAp3ZYI2iJ9eeHfpeOajlto_Re65aNEI01"></script>
+
+<link href="../Content/login%3Fv=Ammh7ig_CwJaW-XMGMJ8TfWHlfFVqAEFbfLrOXCXm4A1.css" rel="stylesheet"/>
+
+
+
+
+<div>
+    <br />
+    <div id="container-registro-usuario" class="panel panel-default">
+        <div class="pb-box voluntariado k-widget panel-body">
+
+            <form id="frm-registro" type="form" method="post" action="RegistroUsuario.html">
+                <fieldset>
+                    <legend>Datos Personales</legend>
+                    <label> Todos los campos son requeridos </label>
+                </fieldset>
+                <br />
+                <div class="row">
+                    <div class="col-md-4">
+                        <label class="control-label">Nombres</label>
+                        <input class="form-control" id="Nombres" name="Nombres" maxlength="50" type="text" value="" placeholder="Ej: Juan Andrés" required data-bind="value: Registro.Nombres" data-value-update="keyup">
+                    </div>
+                    <div class="col-md-4">
+                        <label class="control-label">Primer Apellido</label>
+                        <input class="form-control capitalize" id="ApellidoP" name="ApellidoP" data-bind="value: Registro.ApellidoP" maxlength="30" type="text" value="" placeholder="Ej: Pérez " required data-value-update="keyup">  
+                    </div>
+                    <div class="col-md-4">
+                        <label class="control-label">Segundo Apellido</label>
+                        <input class="form-control capitalize" id="ApellidoM" name="ApellidoM" data-bind="value: Registro.ApellidoM" maxlength="30" type="text" value="" placeholder="Ej: González" required data-value-update="keyup">
+                    </div>
+                </div>
+                <br />
+                <div class="row">
+                    <div class="col-md-4">
+                        <label class="control-label">Tipo de Documento</label>
+                        <select class="full-width" id="TipoDocumento" name="TipoDocumento" data-bind="value: Registro.TipoDocumento" placeholder="Run o Pasaporte" required></select>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="Rut" name="Rut" id="lblRut" class="control-label">Número Documento</label>&nbsp;&nbsp;<span id="formMensajeIdentificadorDocumento" class="label label-danger"></span>
+                        <input class="form-control hidden" id="formIdentificadorDocumento" data-bind="value: Registro.NumeroDocumento" autocomplete="off" placeholder="Ingrese su número de documento" maxlength="20"/>
+                        <input class="form-control" id="rut" data-bind="value: Registro.Rut" maxlength="20" autocomplete="off" placeholder="Ej: 12345678-9">
+                    </div>
+                    <div class="col-md-4">
+                        <label for="Nacionalidad" class="control-label">Nacionalidad</label>
+                        <select class="full-width" id="Nacionalidad" name="Nacionalidad" data-bind="value: Registro.Nacionalidad" required></select>
+                    </div>
+                </div>
+                <br />
+                <fieldset>
+                    <legend>  </legend>
+                </fieldset>
+                <div class="row">
+                    <div class="col-md-3" id="mensaje-fecha">
+                        <label class="control-label">Fecha de Nacimiento</label>
+                        <input class="full-width" id="FechaNacimiento" name="FechaNacimiento" data-bind="value: Registro.FechaNacimiento" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label">Sexo</label>
+                        <div class="form-group">
+                            <input type="radio" id="SexoM" class="k-radio" name="Sexo" data-bind="checked: Registro.Sexo" value="0">
+                            <label for="SexoM" class="k-radio-label"> Masculino</label>
+
+                            <input type="radio" id="SexoF" name="Sexo" class="k-radio" data-bind="checked: Registro.Sexo" value="1">
+                            <label for="SexoF" class="k-radio-label">Femenino</label>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="control-label">Postular al Instituto </label>
+                        <select class="full-width" id="InstitutoAPostular" name="InstitutoAPostular" data-bind="value: Registro.InstitutoId" required></select>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="control-label">Teléfono </label>
+                        <input class="form-control" id="Movil" name="Movil" type="tel" maxlength="9" data-bind="value: Registro.FonoMovil" placeholder="Ej. 912345678 (Sin código de país)" required>
+                    </div>
+                </div>
+                <br />
+                <br />
+                <fieldset>
+                    <legend> Cuenta de usuario </legend>(con estos datos ingresarás al sistema )
+                </fieldset>
+                <br />
+                <div class="row">
+                    <div class="col-md-4">
+                        <label class="control-label">Correo Electrónico</label>
+                        <input class="form-control" id="Mail" name="Mail" type="email" data-bind="value: Registro.Mail" maxlength="60" placeholder="Ej: j.perez@gmail.com" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="control-label">Confirmar Correo </label>
+                        <input class="form-control" id="ConfirmarMail" name="ConfirmarMail" type="email" maxlength="60" placeholder="Repetir Correo" required>
+                    </div>
+                </div>
+                <br />
+                <div class="row">
+                    <div class="col-md-4">
+                        <label class="control-label">Contraseña <i class="fas fa-info-circle tooltips" data-original-title="Utiliza ocho caracteres como mínimo con una combinación de letras y números, mayúsculas y minúsculas" data-toggle="tooltip"></i> </label>
+                        <input class="form-control" id="Contrasenia" name="Contrasenia" data-bind="value: Registro.Password" maxlength="15" type="password" placeholder="Contraseña">
+                        <span id="password_strength"></span>
+                    </div>
+                    <div class="col-md-4 ">
+                        <label class="control-label">Confirmar Contraseña</label>
+                        <input class="form-control" id="ConfirmarContrasenia" name="ConfirmarContrasenia" maxlength="15" type="password" placeholder="Confirme Contraseña" required>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <br />
+                        <input class="k-checkbox" type="checkbox" id="MostrarClave" name="showClave" value="true">
+                        <label class="k-checkbox-label" for="MostrarClave">Mostrar Contraseña</label>
+                    </div>
+                    <div class="col-md-4">
+                        <br />
+                        <input class="k-checkbox" type="checkbox" id="MostrarConfirmacion" name="showClave" value="true">
+                        <label class="k-checkbox-label" for="MostrarConfirmacion">Mostrar Confirmación de Contraseña</label>
+                    </div>
+                    <div class="col-md-4 ">
+                        <div id="btnLogin" class="btn btn-primary pull-left" data-bind="events: { click: RegistrarClick }">Registrarse </div>
+                    </div>
+                </div>
+                
+            </form>
+        </div>
+
+        <div id="condiciones" class="hidden">
+            <div class="panel-body">
+                <div class="row">
+                    <div class="col-md-12 ">
+
+                        <h4> ¿Cuáles son los requisitos para ser Voluntario(a) Permanente?</h4>
+                        <h5>Para ser parte del Voluntariado permanente de Teletón se deben cumplir los siguientes requisitos:</h5>
+                        <ul>
+                            <li>Tener 18 años cumplidos al momento de tu postulación.</li>
+                            <li>Registrarse en nuestro sistema web y completar todos los datos solicitados. </li>
+                            <li> Asistir a una entrevista grupal, una vez aprobada, continuarán las siguiente etapas, entrevista personal, inducción general, capacitaciones específicas por programas y presentar un Certificado de Antecedentes e Inhabilidad para Trabajar con Menores de Edad.</li>
+                            <li>Disponer de un tiempo mínimo para participar de a lo menos tres (3) horas continuas a la semana.</li>
+                            <li>Si ya postulaste es necesario que vuelvas a ingresar la documentación actualizada al momento de la nueva postulación.</li>
+                            <li> Si fuiste paciente Teletón o eres familiar directo de uno, debes esperar 2 años después del alta médica para postular al voluntariado.</li>
+                            <li>No puedes volver a postular después de 3 rechazos.</li>
+                        </ul>
+                        <p> El Voluntariado Teletón cuenta sólo con dos procesos de ingreso al año, el primero en los meses de febrero y marzo, y el segundo entre los meses de julio y agosto.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br />
+</div>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        Teleton.init();
+        Teleton.Registrar.init();
+    });
+</script>
+
+        
+
+
+
+
+<script id="tpl-header-impresion-paciente" type="text/x-kendo-template">
+    <div class="row">
+        <div class="col-md-3">
+            <img class="logo-impresion" src="../Content/images/Logo2020a.png">
+        </div>
+        <div class="col-md-7 title">
+            <br />
+            <label><b>Instituto de Rehabilitación Infantil</b></label><br />
+            <label><b>#=Titulo#</b></label><br />
+        </div>
+        <div class="col-md-2 fecha-emision">
+            <br />
+            <label>Fecha Emisión</label><br />
+            <label>#= FechaEmision #</label>
+        </div>
+    </div>
+    <br />
+    <br />
+    <div class="tpl-header-paciente">
+        <div class="row">
+            <div class="col-md-2"> <label class="control-label">Paciente</label><b class="float-right">:</b></div>
+            <div class="col-md-5">
+                <label>#=Paciente.DatosGenerales.FichaPacienteId # - #=Paciente.DatosGenerales.FullName #</label>
+            </div>
+            <div class="col-md-2"> <label class="control-label">IRI</label><b class="float-right">:</b></div>
+            <div class="col-md-3">
+                <label>#=Paciente.DatosGenerales.InstitutoNombre #</label>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-2"><label class="control-label">Com. Funcional</label><b class="float-right">:</b></div>
+            <div class="col-md-5">
+                <label>#=Paciente.Diagnostico.CompromisoFuncional #</label>
+            </div>
+            <div class="col-md-2"> <label class="control-label">Edad</label><b class="float-right">:</b></div>
+            <div class="col-md-3">
+                <label>#=Paciente.DatosGenerales.Edad #</label>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-2"> <label class="control-label">Diag. Weefim</label><b class="float-right">:</b></div>
+            <div class="col-md-10">
+                <label>#=Paciente.Diagnostico.Weefim #</label>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-2"> <label class="control-label">Diag. Específico</label><b class="float-right">:</b></div>
+            <div class="col-md-10">
+                <label>#=Paciente.Diagnostico.Especifico #</label>
+            </div>
+        </div>
+    </div>
+    <br />
+    <br />
+
+</script>
+
+
+
+
+<script id="tpl-header-impresion-filtro" type="text/x-kendo-template">
+    <div class="row">
+        <div class="col-md-3">
+            <img class="logo-impresion" src="../Content/images/logo-impresion.jpg">
+        </div>
+        <div class="col-md-7 title">
+            <br />
+            <label><b>Instituto de Rehabilitación Infantil</b></label><br />
+        </div>
+        <div class="col-md-2 fecha-emision">
+            <br />
+            <label>Fecha Emisión</label><br />
+            <label>#= FechaEmision #</label>
+        </div>
+    </div>    
+    <br />
+    <br />
+</script>
+
+
+    </div>
+</body>
+<script>
+    $(document).ready(function () {
+        Teleton.publicApiUrl = 'http://publicoqa.teleton.cl';
+        Teleton.init();
+    });
+</script>
+</html>

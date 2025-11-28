@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Login</title>
+    <script src="../bundles/jquery%3Fv=9wcCG1EvGgZxYnnnvE-qr1g33eP6Cb-Iw1wi7CB3pyI1"></script>
+
+    <script src="../bundles/bootstrap%3Fv=1L3V-L3ix1hxhvQ59-8oaZ8sOSyPhG3LGWKRhi28rN01"></script>
+
+    <script src="../bundles/kendo%3Fv=Qvk8E-CyBiEzP31qtG6ibF3_hNM4J4Os9CrqxPkf8t01"></script>
+
+    <script src="../bundles/teleton%3Fv=pHz_OK4WPRyAN10yDmwMqTnJcgEx3FyjMZOsehF1Up01"></script>
+
+    <script src="../bundles/jquery-validate%3Fv=Hu6ykqZcNW1quRvcMKCxm9jhNEY9ythcqWfsSaUs5rI1"></script>
+
+    <script src="../bundles/bootstrap-plugins%3Fv=BlVf4ddv_N8qQx7Uk-KVaAr6MDwtx2rvUEwdsEi5U7U1"></script>
+
+    <script src="../bundles/jquery-plugins%3Fv=uiu8X8OVYcJ8GD2cF3zLtTAHAhMspvSh0u3bGsSPCm01"></script>
+
+    <script src="../bundles/signalR%3Fv=FF0xskWhvTy0u8QfF8rQq6EaBmDnj3gk9g_pdu7W-us1"></script>
+
+    <script src="../bundles/registrar%3Fv=EoDjvnrh__bAp3ZYI2iJ9eeHfpeOajlto_Re65aNEI01"></script>
+
+    <!--    Styles     -->
+    <link href="../Content/kendocss%3Fv=vpNu9hDaa6gatnTVGm0Aeua9VhW1YIJtBGOXlubSigM1.css" rel="stylesheet"/>
+
+    <link href="../Content/boostrap%3Fv=_xxQwIYgbLidK1zKdXFllPXLrKbWxrPZBHV49iZ5ifs1.css" rel="stylesheet"/>
+
+    <link href="../Content/teleton%3Fv=jiOVbaH4Heenk6a-wtrV-Mtayaf8xJZXMYJInxmLpuw1.css" rel="stylesheet"/>
+
+    <script src="../signalr/hubs"></script>
+    <link rel=icon href="../Content/favicon.ico" sizes="16x16" type="image/png">
+    
+</head>
+<body>
+    <div class="container">
+        <div style="height: 80px;" class="navbar navbar-default navbar-main" role="navigation">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                    <span class="sr-only"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="logo" href="Login.html">
+                    <div class="logo1">
+                        &nbsp;
+                        <img src="../Content/images/Logo2020a.png" width=60 />
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        
+<link href="../Content/login%3Fv=Ammh7ig_CwJaW-XMGMJ8TfWHlfFVqAEFbfLrOXCXm4A1.css" rel="stylesheet"/>
+
+<script src="../bundles/loginVoluntariado%3Fv=d5BThksM6oLW6TDs44yKLZ63y5uFcGaErPU2fCtm7Mo1"></script>
+
+
+
+<body>
+    <div id="container-ayuda" class="container">
+        <div class="panel-body">
+            <div class="container">
+                <div class="col-md-4">
+                </div>
+                <div class="col-md-4 pb-box">
+                    <div class="page-header">
+                        <div class="text-center">                         
+                            <label>Si tuviste algún problema, por favor completa tus datos y describe la situación , para poder ayudarte </label>
+                        </div>
+                    </div>
+                    <form id="frm-login" role="form" method="post" action="Ayuda.html">
+                        <div class="form-group">
+                            <input class="form-control" id="Nombre" name="Nombre" type="text" value="" placeholder="Ingresa tu nombre">
+                        </div>
+                        <div class="form-group">
+                            <input class="form-control" id="UserMail" name="UserMail" type="email" value="" placeholder="Ingresa tu correo electrónico">
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control-registro" id="Categoria" name="Categoria" style="width:100%;">
+                                <option value="">Seleccione una categoría</option>
+                                <option value="Consulta">Consulta</option>
+                                <option value="Solicitud">Solicitud</option>
+                                <option value="Problema">Problema con el Sitio Web</option>                              
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="4" cols="50" class="form-control" id="Mensaje" name="Mensaje" type="Text" value="" placeholder="Cuéntanos ¿Cuál fue el problema que tuviste?"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <div id="btnLogin" class="btn btn-primary btn-lg btn-block" data-bind="events: { click: EnvioAyudaClick }">Enviar</div>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-md-4">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+<script>
+    $(document).ready(function () {
+        Teleton.init();
+        Teleton.Login.Ayuda.init();
+    });
+</script>
+
+
+        
+
+
+
+
+<script id="tpl-header-impresion-paciente" type="text/x-kendo-template">
+    <div class="row">
+        <div class="col-md-3">
+            <img class="logo-impresion" src="../Content/images/Logo2020a.png">
+        </div>
+        <div class="col-md-7 title">
+            <br />
+            <label><b>Instituto de Rehabilitación Infantil</b></label><br />
+            <label><b>#=Titulo#</b></label><br />
+        </div>
+        <div class="col-md-2 fecha-emision">
+            <br />
+            <label>Fecha Emisión</label><br />
+            <label>#= FechaEmision #</label>
+        </div>
+    </div>
+    <br />
+    <br />
+    <div class="tpl-header-paciente">
+        <div class="row">
+            <div class="col-md-2"> <label class="control-label">Paciente</label><b class="float-right">:</b></div>
+            <div class="col-md-5">
+                <label>#=Paciente.DatosGenerales.FichaPacienteId # - #=Paciente.DatosGenerales.FullName #</label>
+            </div>
+            <div class="col-md-2"> <label class="control-label">IRI</label><b class="float-right">:</b></div>
+            <div class="col-md-3">
+                <label>#=Paciente.DatosGenerales.InstitutoNombre #</label>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-2"><label class="control-label">Com. Funcional</label><b class="float-right">:</b></div>
+            <div class="col-md-5">
+                <label>#=Paciente.Diagnostico.CompromisoFuncional #</label>
+            </div>
+            <div class="col-md-2"> <label class="control-label">Edad</label><b class="float-right">:</b></div>
+            <div class="col-md-3">
+                <label>#=Paciente.DatosGenerales.Edad #</label>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-2"> <label class="control-label">Diag. Weefim</label><b class="float-right">:</b></div>
+            <div class="col-md-10">
+                <label>#=Paciente.Diagnostico.Weefim #</label>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-2"> <label class="control-label">Diag. Específico</label><b class="float-right">:</b></div>
+            <div class="col-md-10">
+                <label>#=Paciente.Diagnostico.Especifico #</label>
+            </div>
+        </div>
+    </div>
+    <br />
+    <br />
+
+</script>
+
+
+
+
+<script id="tpl-header-impresion-filtro" type="text/x-kendo-template">
+    <div class="row">
+        <div class="col-md-3">
+            <img class="logo-impresion" src="../Content/images/logo-impresion.jpg">
+        </div>
+        <div class="col-md-7 title">
+            <br />
+            <label><b>Instituto de Rehabilitación Infantil</b></label><br />
+        </div>
+        <div class="col-md-2 fecha-emision">
+            <br />
+            <label>Fecha Emisión</label><br />
+            <label>#= FechaEmision #</label>
+        </div>
+    </div>    
+    <br />
+    <br />
+</script>
+
+
+    </div>
+</body>
+<script>
+    $(document).ready(function () {
+        Teleton.publicApiUrl = 'http://publicoqa.teleton.cl';
+        Teleton.init();
+    });
+</script>
+</html>
